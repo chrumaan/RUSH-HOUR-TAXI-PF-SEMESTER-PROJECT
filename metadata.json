@@ -1,0 +1,6 @@
+{
+  "name": "Rush Hour Taxi",
+  "description": "A 20x20 grid taxi driving arcade game with procedural city boards, traffic AI, autopilot pathfinding, and persistent top-5 high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
